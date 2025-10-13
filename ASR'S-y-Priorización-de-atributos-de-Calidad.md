@@ -49,8 +49,7 @@
 ---
 
 # Árbol de Priorización de Atributos de Calidad
-
-**Nivel 1: Calidad del Sistema**  
+  
 ├── **Integridad y Seguridad de Datos** *(Alta prioridad)*  
 │   ├── Seguridad  
 │   └── Integridad de datos  
