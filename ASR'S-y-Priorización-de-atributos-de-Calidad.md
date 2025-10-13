@@ -50,15 +50,16 @@
 
 # Árbol de Priorización de Atributos de Calidad
 
-Calidad del Sistema
-├── Integridad y Seguridad de Datos (Alta prioridad)
-│ ├── Seguridad
-│ └── Integridad de datos
-├── Escalabilidad y Mantenibilidad (Prioridad media)
-│ ├── Escalabilidad
-│ └── Mantenibilidad
-└── Usabilidad y Disponibilidad (Prioridad baja)
-├── Usabilidad
-└── Disponibilidad
+**Nivel 1: Calidad del Sistema**  
+├── **Integridad y Seguridad de Datos** *(Alta prioridad)*  
+│   ├── Seguridad  
+│   └── Integridad de datos  
+├── **Escalabilidad y Mantenibilidad** *(Prioridad media)*  
+│   ├── Escalabilidad  
+│   └── Mantenibilidad  
+└── **Usabilidad y Disponibilidad** *(Prioridad media-baja)*  
+    ├── Usabilidad  
+    └── Disponibilidad
+
 
 
